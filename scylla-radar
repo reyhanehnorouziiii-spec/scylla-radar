@@ -1,0 +1,22 @@
+# Scylla Radar
+
+A sharp, rule-driven breakout and liquidity-trap risk radar inspired by **Scylla**—built to spot false breakouts, size positions with discipline, and protect capital before entering volatile moves.
+
+## Myth & Logic
+In Greek mythology, **Scylla** waited at the narrow strait, testing every vessel that passed through dangerous waters. In trading, breakout zones are the straits where liquidity traps, fakeouts, and overextended entries punish careless moves.
+
+`Scylla Radar` evaluates setups before execution:
+- **Fakeout & Trap Detection:** Flags low-volume breakouts, long rejection wicks, and stretched entries
+- **Position & Risk Sizing:** Calculates exact dollar risk, position size, and `R:R` ratio from account rules
+- **Decision Signals:** Outputs clear `PASS`, `CAUTION`, or `REJECT` states instead of emotional entries
+
+## Planned Architecture
+- `scylla_core.py`: Breakout quality scoring, fakeout flags, and risk/position sizing engine
+- `scenarios.py`: Test cases for clean breakouts, stop-hunts, and low-conviction moves
+- `report.py`: Clean pre-trade risk summary before placing an order
+
+## Engineering Mindset
+Raw speed in markets means nothing without precision and restraint. `Scylla Radar` turns noisy price action into structured, repeatable risk checks.
+
+## Status
+Active build — repository initialized with core specification.
